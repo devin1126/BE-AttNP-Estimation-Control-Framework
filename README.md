@@ -55,8 +55,6 @@ The following baselines are included for comparison:
 
 * Distributed Kalman Filter (DKF)
 * Graph Neural Network (GNN)
-* Standard BE-AttNP
-* Physics-Informed BE-AttNP
 
 ### Dataset Generation
 
